@@ -1,0 +1,15 @@
+{
+  "name": "ai4",
+  "description": "AI4 tools for agents: check signed records and .ai4 name control. Private preview.",
+  "owner": {
+    "name": "The Singulant",
+    "email": "support@thesingulant.ai"
+  },
+  "plugins": [
+    {
+      "name": "ai4-names",
+      "source": "./plugins/ai4-names",
+      "description": "Check AI4 signed records and the proof that a .ai4 name's holder agreed to an agent key. Reads no chain."
+    }
+  ]
+}

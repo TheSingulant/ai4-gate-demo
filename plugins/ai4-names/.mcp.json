@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai4-names": {
+      "command": "python3",
+      "args": ["-B", "${CLAUDE_PLUGIN_ROOT}/assets/server/ai4_names_server.py"]
+    }
+  }
+}

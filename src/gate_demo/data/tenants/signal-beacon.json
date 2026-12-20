@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "tenant": "signal-demo",
+  "tools": [
+    {
+      "name": "detect_signal",
+      "description": "Decide whether a simulated beacon may be processed. Demonstration only. No audio is decoded.",
+      "params": ["purpose", "app_id", "user_id_hash"],
+      "target": "{purpose}"
+    },
+    {
+      "name": "export_identifier",
+      "description": "Decide whether a simulated beacon id may be noted for one named recipient. This is not a transmission.",
+      "params": ["identifier_type", "recipient", "purpose"],
+      "target": "{recipient}"
+    }
+  ],
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "tool": "detect_signal",
+        "target": "ad_matching",
+        "decision": "allow",
+        "reason": "ad matching may be considered when a signed authorization matches"
+      },
+      {
+        "tool": "detect_signal",
+        "target": "cross_device_link",
+        "decision": "allow",
+        "reason": "cross device link may be considered when a signed authorization matches"
+      },
+      {
+        "tool": "export_identifier",
+        "args": {"identifier_type": "beacon_id", "recipient": "ad-network.example"},
+        "decision": "allow",
+        "reason": "beacon id may be noted only for ad-network.example when the authorization names that recipient"
+      },
+      {
+        "tool": "export_identifier",
+        "decision": "deny",
+        "reason": "simulated export is default deny"
+      }
+    ]
+  }
+}

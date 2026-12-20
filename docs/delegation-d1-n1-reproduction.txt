@@ -1,0 +1,17 @@
+N1 reproduction on frozen PR #13 HEAD 005632f79d6829a51dc068d50ea05221f32f5ba8, before the round 2 fix.
+
+Command shape: build a store, accept one credential, then on a raw sqlite3 connection (recursive_triggers left at the default) run INSERT OR REPLACE to point that credential id at the signing-input hash of a second valid credential with the same id and a different scope. Reopen through DelegationGate.open and check both credentials.
+
+Result:
+
+recursive_triggers 0
+INSERT_OR_REPLACE committed
+stored_matches_new True
+triggers still present, including credential_ids_no_update and credential_ids_no_delete
+rebound_permitted True
+original_permitted False
+original_internal DLG_CREDENTIAL_ID_CONFLICT
+
+open() succeeded. The triggers were not dropped. The second signed credential was accepted and the original body then conflicted.
+
+The same statement on a connection configured by connect_database, after PRAGMA recursive_triggers=ON is read back as 1, raises IntegrityError append-only and leaves the original hash in place. A raw connection that sets the pragma off can still REPLACE. That limit is tested and is not a whole-file defense.

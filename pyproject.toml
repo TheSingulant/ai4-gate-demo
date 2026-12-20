@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai4-gate-demo"
+version = "0.2.0"
+description = "An authorization gate for agent tool calls: approve the exact action, or it does not run."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+authors = [{ name = "The Singulant", email = "support@thesingulant.ai" }]
+dependencies = [
+  "cryptography>=42",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "httpx>=0.27",
+  "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+nebius = ["openai>=1.40"]
+dev = ["pytest>=8"]
+mcp = ["mcp>=2.0,<3.0"]
+
+[project.scripts]
+gate-demo = "gate_demo.demo:main"
+gate-demo-server = "gate_demo.server:main"
+gate-verify = "gate_verify.verify:main"
+ai4-authority-pilot = "gate_demo.authority_server:main"
+ai4-authority-mcp = "gate_demo.authority_mcp:main"
+
+[tool.setuptools.packages.find]
+# ai4_receipts lives in this repository for now and is installed with the Gate.
+where = ["src", "packages/ai4-receipts/src"]
+
+[tool.setuptools.package-data]
+gate_demo = ["static/*.html", "data/tenants/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,11 @@
+{
+  "name": "ai4-names",
+  "displayName": "AI4 Names",
+  "version": "0.2.0",
+  "description": "Check AI4 signed records and the proof that a .ai4 name's holder agreed to an agent key. Offline: reads no chain and permits no action.",
+  "author": {
+    "name": "The Singulant",
+    "email": "support@thesingulant.ai"
+  },
+  "keywords": ["ai4", "agent-identity", "names", "signed-records", "verification"]
+}

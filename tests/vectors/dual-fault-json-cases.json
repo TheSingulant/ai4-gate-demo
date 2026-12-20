@@ -1,0 +1,1319 @@
+{
+ "public_key_hex": "111a98598a17b3c97db6775390c7bf12b646f73239808f09896df3e69b31a487",
+ "cases": [
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [[{}, {}, {}], {\"\u00cc\": {}, \"z\": -9007199254740992}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"\\u0011A\u00a86\\u0005\": \"\u00af\\u0016\\u0002a\udb6d\udf72\ud8b7\udc15\u00f8\", \"\u00ad|:/^\": {}, \"\ud83c\udffb\": {\"x>z\": \"G\u008a9j\u0099\u00bc\ud938\udf29\ud81b\udfa9\u00f7\u00ff\u00cd\u008b\ud887\udc93r\\u0019o\udbaa\udc4f\"}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"\\u0011A\u00a86\\u0005\": \"\u00af\\u0016\\u0002a\udb6d\udf72\ud8b7\udc15\u00f8\", \"\u00ad|:/^\": {}, \"\ud83c\udffb\": {\"x>z\": \"G\u008a9j\u0099\u00bc\ud938\udf29\ud81b\udfa9\u00f7\u00ff\u00cd\u008b\ud887\udc93r\\u0019o\udbaa\udc4f\"}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"'F\": {\"\\u0017\": {\"}\": 9007199254740994}}, \"\": [], \"<:pYo \": [9007199254740990], \"e^c\": {\"\": \"\ud94a\udef0\u00daEP\u00b4T\", \"\u00e1ZA.T\": 9007199254740993, \"\ud97c\uded4C\udb86\udc19\": \";\", \"\\u0016n\ud878\udc4e\u00f7\": -1152921504606846976}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [-9007199254740993, null, false, true]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [-9007199254740993, true, false, true]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 814322507265761306908943187968, \"type\": \"ai4.authority.assessment\", \"body\": {\"\\u0012\": [false, null, 9007199254740991]}, \"body_sha256\": \"4a31f69000bfb86c561ef08365ab0eb893cd7a56e007b30752e2d2e424e937b7\", \"signer_key_id\": \"f86c6aace19c7544e9e6b4401b9eeaf08b371de058d1f5652945b5339fbfa834\", \"signature_b64\": \"1KDRdBfDzcvayXHOOtigPM+pEphXyJv0pXWU+9Rq22ih5vj7PpdkUUeQRJdV6w4MCs3NAPwhepl/8WejVBLDBQ==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.test.note\", \"body\": {\"0\\u0019\\u001d\\fA\": [], \"\\b\": [9007199254740993, 9007199254740992]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.test.note\", \"body\": {\"0\\u0019\\u001d\\fA\": [], \"\\b\": [9007199254740993, 9007199254740992]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.test.note\", \"body\": {\"0\\u0019\\u001d\\fA\": [], \"\\b\": [9007199254740993, 9007199254740992]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.meter.usage\", \"body\": {\"\u00dd$\ud931\udd04\\u0006\udbb2\udd35\": -9007199254740994, \"\udbbb\udd4c*\u00da\": false}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.meter.usage\", \"body\": {\"\u00dd$\ud931\udd04\\u0006\udbb2\udd35\": -9007199254740994, \"\udbbb\udd4c*\u00da\": false}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"\": {\"~CnKK\": 9007199254740993}, \"Z5\u0087\u00a8\ud8a1\udca5\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"\": {\"~CnKK\": 9007199254740993}, \"Z5\u0087\u00a8\ud8a1\udca5\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"\": {\"~CnKK\": 9007199254740993}, \"Z5\u0087\u00a8\ud8a1\udca5\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.test.note\", \"body\": {\"v\": [[[], null, {}], {}, 9007199254740994, \"\u268e\"]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.test.note\", \"body\": {\"v\": [[[], [], {}], {}, 9007199254740994, \"\u268e\"]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.test.note\", \"body\": {\"v\": [[[], [], []], {}, 9007199254740994, \"\u268e\"]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.test.note\", \"body\": {\"v\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.test.note\", \"body\": {\"v\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.test.note\", \"body\": {\"v\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.meter.usage\", \"body\": {\"0A\\\"%d3\": {}, \"\": {\"\u00e1l\ud8c1\udccc\u00c24\": 9007199254740990}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.meter.usage\", \"body\": {\"0A\\\"%d3\": {}, \"\": {\"\u00e1l\ud8c1\udccc\u00c24\": 9007199254740990}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": [228758805140820736, -6169718013], \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": \"f\u00ee\u00ack\"}, \"body_sha256\": \"70d10d60843ae1fac16e919b279e844dfa62e3b68d8ecf79d30a2dc9886c81e8\", \"signer_key_id\": \"f86c6aace19c7544e9e6b4401b9eeaf08b371de058d1f5652945b5339fbfa834\", \"signature_b64\": \"Mo87KbzdusMqhREV/omQOC/m+Btns4EeTyHYZv+a1SK7o0FVsKkZfqxsLr+dD8Mo1tA+ypPMzeUfi4lNgR3sDA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"v\": [{\"\": \"\", \"\\\\r\": -257804736412416, \"\u023a\": -9007199254740994, \"H\u00bd!?\u00ac\": 9007199254740990}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"\\r\": {}, \"\": {\"\udb31\udd99\": 824}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": 3322101559542005006073856, \"type\": \"ai4.meter.usage\", \"body\": {\"v\": 9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate\", \"body\": {\"v\": [-9007199254740993]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate\", \"body\": {\"v\": [-9007199254740993]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.authority.assessment\", \"body\": {\"\\u001d]:u\": {\"+0.0\": [9007199254740994, 2073]}, \"p\\u001b\": {\"\": {}}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate.receipt\", \"body\": {\"\\u001d]:u\": {\"+0.0\": [9007199254740994, 2073]}, \"p\\u001b\": {\"\": {}}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"\\u001d]:u\": {\"+0.0\": [9007199254740994, 2073]}, \"p\\u001b\": {\"\": {}}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"v\": [{\"\": \"x\udb9f\ude88\ud86a\udf9f\"}, {\"\": \"x\udb9f\ude88\ud86a\udf9f\"}, {}, {\"\uda83\udf2aE\\u0003\": \"x\udb9f\ude88\ud86a\udf9f\"}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"v\": [{}, {\"\": \"x\udb9f\ude88\ud86a\udf9f\"}, {}, {\"\uda83\udf2aE\\u0003\": \"x\udb9f\ude88\ud86a\udf9f\"}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"v\": [{}, {}, {}, {\"\uda83\udf2aE\\u0003\": \"x\udb9f\ude88\ud86a\udf9f\"}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.test.note\", \"body\": {\"\\u0010\": [true, -786288, -9007199254740994, true]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.authority.assessment\", \"body\": {\"`\\\\\": false, \"\u00f1\u00aa\ud840\udf54\\u0005\u00ae\": -9007199254740990, \"\ud98d\udcf1m\": \"<\ud815\udc9e\udbde\udcb3\"}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"\\u001d#Rl\u00f8\": 9007199254740990}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": -9007199254740992}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.test.note\", \"body\": {\"v\": [{}, {}, {\"\": -4310, \"\\\".\": 9007199254740993}, {}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate.receipt\", \"body\": {\"\u00a5\u00e3\u00bdJ\\u0011\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.test.note\", \"body\": {\"\u00a5\u00e3\u00bdJ\\u0011\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.test.note\", \"body\": {\"\u00a5\u00e3\u00bdJ\\u0011\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate.receipt\", \"body\": {\"J\\u000fP\u009e\uda7b\udd9d\": null}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.meter.usage\", \"body\": {\"J\\u000fP\u009e\uda7b\udd9d\": null}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.authority.assessment\", \"body\": {\"\u00db\udaf2\udf19\\u0007\ud8ee\udfd3\u00e9\": [\"\", -9007199254740993, -9007199254740991, -9007199254740994]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.authority.assessment\", \"body\": {\"\u00db\udaf2\udf19\\u0007\ud8ee\udfd3\u00e9\": [\"\", -9007199254740993, -9007199254740991, -9007199254740994]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [{\"$4\u00eb\u0095\uda5e\ude72\": []}, {}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.test.note\", \"body\": {\"\ud879\udc56\\u001a\ud9d9\udf40\ud964\udd59\u00cc\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.test.note\", \"body\": {\"\ud879\udc56\\u001a\ud9d9\udf40\ud964\udd59\u00cc\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.test.note\", \"body\": {\"\ud879\udc56\\u001a\ud9d9\udf40\ud964\udd59\u00cc\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate.receipt\", \"body\": {\"\u00f8\u00d1`@j\": {\"S>\": false, \"\\u0016u\\u001cH\\u0001\\u0014\": {}}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"v\": [9007199254740992, true, \"wf\u00ae\u00cfU,\udbea\udfab\\u0005\\u0006\\u0007\u00cbm>\u00f4\"]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"v\": [9007199254740992, true, true]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate\", \"body\": {\"\ud965\ude31\u00fb\u00d5\u00fe\": 1152921504606846976}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate\", \"body\": {\"\ud965\ude31\u00fb\u00d5\u00fe\": 1152921504606846976}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate\", \"body\": {\"\ud965\ude31\u00fb\u00d5\u00fe\": 1152921504606846976}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"+9#K\": -9007199254740994, \"a\": \"\udba0\udcb9+\\u0007\u00a1\u00c7\u009f\u00c2\u0091\ud8b5\udfe2\", \"\\u0015\\u0018F\": -4294967297}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"+9#K\": -9007199254740994, \"a\": \"\udba0\udcb9+\\u0007\u00a1\u00c7\u009f\u00c2\u0091\ud8b5\udfe2\", \"\\u0015\\u0018F\": -4294967297}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.test.note\", \"body\": {\"\ud9ee\ude73\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.test.note\", \"body\": {\"\ud9ee\ude73\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.meter.usage\", \"body\": {\"\": null, \"\ud91b\udd9a\u0080\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 225, \"type\": \"ai4.test.note\", \"body\": {\"v\": [[-9007199254740994]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 225, \"type\": \"ai4.test.note\", \"body\": {\"v\": [[-9007199254740994]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": -3599, \"type\": \"ai4.authority.assessment\", \"body\": {\"\\b!\u00aa>\": []}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [{\"\udabc\udda2\": true}, [], {}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [{\"\udabc\udda2\": true}, [], {\"\": true}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.test.note\", \"body\": {\"body\": -3557, \"\u00ad\u00a7I6=\": true, \"\": false, \"\u0092\u00fd\": \"\udb05\udef7,\ud97d\udcf1\"}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [false, {\"\": -9007199254740991, \"6\uda7a\ude4d\": -1353, \"\u00eb\u00ec\u00fd\": -1152921504606846976, \"\u00c6\ud84c\udefe(\u00c2\": \"\u00aa\u00c6\u00da\u00b7\u009c\u00e0IN\u00efv\u00f3\"}, 9007199254740991]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [9007199254740991, {\"\": -9007199254740991, \"6\uda7a\ude4d\": -1353, \"\u00eb\u00ec\u00fd\": -1152921504606846976, \"\u00c6\ud84c\udefe(\u00c2\": \"\u00aa\u00c6\u00da\u00b7\u009c\u00e0IN\u00efv\u00f3\"}, 9007199254740991]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [9007199254740991, {\"\": -9007199254740991, \"6\uda7a\ude4d\": -1353, \"\u00eb\u00ec\u00fd\": -1152921504606846976, \"\u00c6\ud84c\udefe(\u00c2\": \"\u00aa\u00c6\u00da\u00b7\u009c\u00e0IN\u00efv\u00f3\"}, {\"\": -9007199254740991, \"6\uda7a\ude4d\": -1353, \"\u00eb\u00ec\u00fd\": -1152921504606846976, \"\u00c6\ud84c\udefe(\u00c2\": \"\u00aa\u00c6\u00da\u00b7\u009c\u00e0IN\u00efv\u00f3\"}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"else\": \"\u00f2\\u001a;\", \"ae\\u001c\u00af\u0086\": null, \"\ud892\udc87\ud983\udd5d\u57c5\u00a6h\": true}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [{\"\u00e5\ud80d\udcc9\uda36\ude34\": null}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [{\"\u00e5\ud80d\udcc9\uda36\ude34\": null}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.gate.receipt\", \"body\": {\"\\tbdpxk\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"\\u001eT\\u0003u\": [{\"\": [174442, \"\\u0011\u00eb\u00ac\\u000e\u0086\ud960\ude89\u00e4\u0086\u00c6\u0086\u00fd\", true, true], \"\udb7f\ude0c\u00f8FyN\": {}, \"A\": {\"\": -9007199254740993}, \"\udb97\udfaf\": -6033}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [[[-9007199254740993], [], -9007199254740993], {}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [[[-9007199254740993], [-9007199254740993], -9007199254740993], {}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [9007199254740992]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate\", \"body\": {\"v\": [9007199254740992]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate\", \"body\": {\"v\": [9007199254740992]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"v\": [9007199254740992]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": [-1906, -2930], \"type\": \"ai4.authority.assessment\", \"body\": {\"\u00b3\": [\"\ud9ed\udcf25\u00bf\"]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"IK\": 9007199254740993, \"\\u0011q\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"IK\": 9007199254740993, \"\\u0011q\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate\", \"body\": {\"IK\": 9007199254740993, \"\\u0011q\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"IK\": 9007199254740993, \"\\u0011q\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"IK\": 9007199254740993, \"\\u0011q\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.test.note\", \"body\": {\"v\": [{\"P\": 9007199254740992}, {\"P\": 9007199254740992}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.test.note\", \"body\": {\"v\": 9007199254740993}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate\", \"body\": {\"`\u00f9\u00f8\u00f1\u00d9\": {\"}\": \"R\u00e2v\u00c2\", \"O\u00e7\": \"\", \"\u00d0\udb77\udedb\ud91d\udd54\udb02\udf1e\u00d6\": false, \"\ud865\udf5e\u008b\u00e0#\ud872\udf46\": null}, \"%\": {\"\": -9007199254740991, \"\u00be\u0089\u00e4j\u00ea\": -9007199254740991}, \"\u391e\": {\"\ud912\udd1a\": null}, \"\\u0018\": []}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.authority.assessment\", \"body\": {\"5\ud8eb\udf8e\u00d5\u00b0\": false}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"v\": 9007199254740993}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"\\u0012,\u008e\": {\"L|\\u0001c\": 9007199254740992}, \"\u0088\": {\"\": \"\"}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate\", \"body\": {\"T\u00b3\": {}, \"\u0099\": {\"\": \"disagree_summary\"}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"T\u00b3\": {}, \"\u0099\": {\"\": \"disagree_summary\"}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"T\u00b3\": {}, \"\u0099\": {\"\": \"disagree_summary\"}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"T\u00b3\": {}, \"\u0099\": {\"\": \"disagree_summary\"}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [9007199254740991, 9007199254740993, false]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [9007199254740991, 9007199254740993, 9007199254740993]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [9007199254740991, 9007199254740993, 9007199254740991]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"~\u00eeK.\\u0013\": [101], \"\u0093\ud860\ude0d\": [-272905, true]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [\"\u00ce\", 9007199254740994, 9007199254740991, null]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"\u00ce\u00c8\": {\"B\\u001ci~4N\": {\"\\u0007?P&\": 9007199254740991}, \"!\\u0005t\": [], \"1!}V'\\u0016\": [], \"vU\\u0001\": {}, \"-\\\\\": {\"\": -1817127, \"7\": 1000}}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"\u00ce\u00c8\": {\"B\\u001ci~4N\": {\"\\u0007?P&\": 9007199254740991}, \"!\\u0005t\": [], \"1!}V'\\u0016\": [], \"vU\\u0001\": {}, \"-\\\\\": {\"\": -1817127, \"7\": 1000}}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"\", \"type\": \"ai4.meter.usage\", \"body\": {\"|\ud9b2\uded50\u00ed\": false}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"\", \"type\": \"ai4.meter.usage\", \"body\": {\"|\ud9b2\uded50\u00ed\": false}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [9007199254740992, {}, {}, null]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"z8\": -9007199254740994, \".\": {\"Id.P=J\": -9007199254740990}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate.receipt\", \"body\": {\"\ud954\udccc\u00aa\u0091\": {\"\": null}, \"\\r\u00d94|\": {\"\ud978\udc5d7\u00e9\": {}, \"\udbe1\udd10\": false, \"\ud978\udef1\": -9007199254740992, \"l\u00b9\": [-9007199254740993]}, \"\u00f0E\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"\ud954\udccc\u00aa\u0091\": {\"\": null}, \"\\r\u00d94|\": {\"\ud978\udc5d7\u00e9\": {}, \"\udbe1\udd10\": false, \"\ud978\udef1\": -9007199254740992, \"l\u00b9\": [-9007199254740993]}, \"\u00f0E\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate.receipt\", \"body\": {\"\ud954\udccc\u00aa\u0091\": {\"\": null}, \"\\r\u00d94|\": {\"\ud978\udc5d7\u00e9\": {}, \"\udbe1\udd10\": false, \"\ud978\udef1\": -9007199254740992, \"l\u00b9\": [-9007199254740993]}, \"\u00f0E\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate.receipt\", \"body\": {\"\ud954\udccc\u00aa\u0091\": {\"\": null}, \"\\r\u00d94|\": {\"\ud978\udc5d7\u00e9\": {}, \"\udbe1\udd10\": false, \"\ud978\udef1\": -9007199254740992, \"l\u00b9\": [-9007199254740993]}, \"\u00f0E\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"}W\ud848\udce4\udaa8\udff0\u008c\": [], \"0R\": {\"$\": 26953517}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"}W\ud848\udce4\udaa8\udff0\u008c\": [], \"0R\": {\"$\": 26953517}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [{\"\": \"\udaf8\ude69\ud831\uddf7\u00e4\u00d4\udb53\udc443\\u0002\u0085\"}, [-9007199254740992, -9007199254740993], [-9007199254740993]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [{\"\": \"\udaf8\ude69\ud831\uddf7\u00e4\u00d4\udb53\udc443\\u0002\u0085\"}, [-9007199254740992, -9007199254740993], [-9007199254740993]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [{\"\": \"\udaf8\ude69\ud831\uddf7\u00e4\u00d4\udb53\udc443\\u0002\u0085\"}, [-9007199254740993, -9007199254740993], [-9007199254740993]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [{\"\": \"\udaf8\ude69\ud831\uddf7\u00e4\u00d4\udb53\udc443\\u0002\u0085\"}, [-9007199254740993], [-9007199254740993]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [{\"\": \"\udaf8\ude69\ud831\uddf7\u00e4\u00d4\udb53\udc443\\u0002\u0085\"}, [-9007199254740993], {\"\": null}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [{\"\": null}, [-9007199254740993], {\"\": null}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.test.note\", \"body\": {\"'\\u0000\": {\"^\\u000ecyis\": \"\"}, \"\": {\"\": \"\u00f2\u00af\u00f6vA\"}, \"\\u0001\\u0015~\": {}, \"\u00c4\u0098q\u00d8\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate\", \"body\": {\"\u00d3o[\": [-9007199254740992, true, \"\", 1381]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"\u00d3o[\": [-9007199254740992, true, \"\", 1381]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"\u00d3o[\": [-9007199254740992, true, \"\", 1381]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.meter.usage\", \"body\": {\"\\u0012^D)\\\":\": {}, \"6dkf\\u0018\\u0001\": [{\"\u00a8\": -9007199254740993}, 529, {}, [-9007199254740993, false]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.authority.assessment\", \"body\": {\"\\u0012^D)\\\":\": {}, \"6dkf\\u0018\\u0001\": [{\"\u00a8\": -9007199254740993}, 529, {}, [-9007199254740993, false]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.test.note\", \"body\": {\"_\u00c6\u00f1\": false, \"\u00e6\u00cf\u64a7{ \": \"c\u0084\uda2b\uddec\u00c4\u0082\u00fe\u00ee*\"}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.meter.usage\", \"body\": {\"v\": 9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.test.note\", \"body\": {\"\\u0001\": 9007199254740993, \"\": false}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [[], -9007199254740994]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"\", \"type\": \"ai4.gate.receipt\", \"body\": {\"\u00c2\\u0018\u7196\\u001c\ud895\ude81\": null, \"=\": \"\\\\\\u0001\u00b5\u0096\u00ab\udaa1\udde2\ud992\udfdf\u00c9V\ud824\uddae\u00dfd\ud8c7\udf0d\\u0002\"}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\\u0007&\": \"\u00d6\ud89f\udcba\ud984\uddae+\", \"\": null, \" c#A }\": null, \"BL\": 9007199254740994, \"+U\": true}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\\u0007&\": \"\u00d6\ud89f\udcba\ud984\uddae+\", \"\": null, \" c#A }\": null, \"BL\": 9007199254740994, \"+U\": true}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [{}, [], {\"False\": {}, \"\": {\"Q\u00b1r\u00e6\u00fc\": null, \"\udac1\udfc6\u00cfl\ua921\u00ce\": false}, \"F\\u00180\": \"signature\", \"8uS\": -9007199254740990}, [{\"\": null, \"B\\u0006\": \"\u00f8\", \"B\": -9007199254740993, \"\u00c5\u00e2\udb2e\udf2c\u009fL\": \"\udb1b\ude87\u0097\udbbb\udf81\u0083~\udaa3\udd86\udb12\udeaf\"}, 9007199254740992]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [{}, [{\"\": null, \"B\\u0006\": \"\u00f8\", \"B\": -9007199254740993, \"\u00c5\u00e2\udb2e\udf2c\u009fL\": \"\udb1b\ude87\u0097\udbbb\udf81\u0083~\udaa3\udd86\udb12\udeaf\"}, 9007199254740992], {\"False\": {}, \"\": {\"Q\u00b1r\u00e6\u00fc\": null, \"\udac1\udfc6\u00cfl\ua921\u00ce\": false}, \"F\\u00180\": \"signature\", \"8uS\": -9007199254740990}, [{\"\": null, \"B\\u0006\": \"\u00f8\", \"B\": -9007199254740993, \"\u00c5\u00e2\udb2e\udf2c\u009fL\": \"\udb1b\ude87\u0097\udbbb\udf81\u0083~\udaa3\udd86\udb12\udeaf\"}, 9007199254740992]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [{\"False\": {}, \"\": {\"Q\u00b1r\u00e6\u00fc\": null, \"\udac1\udfc6\u00cfl\ua921\u00ce\": false}, \"F\\u00180\": \"signature\", \"8uS\": -9007199254740990}, [{\"\": null, \"B\\u0006\": \"\u00f8\", \"B\": -9007199254740993, \"\u00c5\u00e2\udb2e\udf2c\u009fL\": \"\udb1b\ude87\u0097\udbbb\udf81\u0083~\udaa3\udd86\udb12\udeaf\"}, 9007199254740992], {\"False\": {}, \"\": {\"Q\u00b1r\u00e6\u00fc\": null, \"\udac1\udfc6\u00cfl\ua921\u00ce\": false}, \"F\\u00180\": \"signature\", \"8uS\": -9007199254740990}, [{\"\": null, \"B\\u0006\": \"\u00f8\", \"B\": -9007199254740993, \"\u00c5\u00e2\udb2e\udf2c\u009fL\": \"\udb1b\ude87\u0097\udbbb\udf81\u0083~\udaa3\udd86\udb12\udeaf\"}, 9007199254740992]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"\u00d33\u00d9\uda72\udc4d\ue2a3\": null}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"\ud853\udfc3\u00aa4\": [[]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"\ud853\udfc3\u00aa4\": [[]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [2460, {\"\": null, \"H\u00bb\": null}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [56423, {\"\": null, \"H\u00bb\": null}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"\", \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [56423, {\"\": null, \"H\u00bb\": null}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"depth\": null, \"\u0090\udbf2\uddf1X\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.authority.assessment\", \"body\": {\"\": -9007199254740994, \"w\\\\\\n|Y>\": true, \"U\\u0003\": -3437375}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.authority.assessment\", \"body\": {\"\": -9007199254740994, \"w\\\\\\n|Y>\": true, \"U\\u0003\": -3437375}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"\": 4578, \"\\\\\udafe\ude80\": -209}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [-29, -9007199254740990, 9007199254740993, 708]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [-29, -9007199254740990, 9007199254740993, 708]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [-29, -9007199254740990, 9007199254740993, 708]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"/ 2000\": [{\"\\u000e\\u0018\": null, \"\": 810}, {\"0.1.0\": \"\", \"\u00cam\": true, \"\u0e01 \u0e33\u0e01\u0e33\": \"6\udaf9\uddd4\u0098`\", \"K\": -9007199254740991}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"/ 2000\": [{\"\\u000e\\u0018\": null, \"\": 810}, {\"0.1.0\": \"\", \"\u00cam\": true, \"\u0e01 \u0e33\u0e01\u0e33\": \"6\udaf9\uddd4\u0098`\", \"K\": -9007199254740991}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate\", \"body\": {\"\u00ee\u00b2\udbef\udd0e\\u0012\u00ea\": {\"\": -17542, \"\uda5f\udf7d\udb86\udfac\": \"\udbfd\udf73\u00ddr\u2bb3\\u0010\udb45\udf86Mr\u00c4T\udbaa\udd3a\uda58\udcea\", \"\u00db\": 9007199254740993}, \"\\u0016/\ud9a1\uddd8\": 130822, \"\u00b8\u00d8D@\u00a1\": false}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate.receipt\", \"body\": {\"\u00ee\u00b2\udbef\udd0e\\u0012\u00ea\": {\"\": -17542, \"\uda5f\udf7d\udb86\udfac\": \"\udbfd\udf73\u00ddr\u2bb3\\u0010\udb45\udf86Mr\u00c4T\udbaa\udd3a\uda58\udcea\", \"\u00db\": 9007199254740993}, \"\\u0016/\ud9a1\uddd8\": 130822, \"\u00b8\u00d8D@\u00a1\": false}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"\u00ee\u00b2\udbef\udd0e\\u0012\u00ea\": {\"\": -17542, \"\uda5f\udf7d\udb86\udfac\": \"\udbfd\udf73\u00ddr\u2bb3\\u0010\udb45\udf86Mr\u00c4T\udbaa\udd3a\uda58\udcea\", \"\u00db\": 9007199254740993}, \"\\u0016/\ud9a1\uddd8\": 130822, \"\u00b8\u00d8D@\u00a1\": false}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate.receipt\", \"body\": {\"\u00d66\": {\"`\\u0017\\rS\u0080\": \"1\u00c8\\u0011\"}, \"text\": {\"\": false}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.authority.assessment\", \"body\": {\"\u008e\u00edIV\uda55\ude92\": {\"Z\": 9007199254740990}, \"0\": {\"SSEIh)\": -295, \"\\u000b\\f_Zw\": 1169}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.test.note\", \"body\": {\"v\": [[], {\"3\\u001d=7?[\": true, \"@nSk\\u000f4\": \"\udb8a\udc81\u00f0Z\u00c0\u00cd}\u00ed\u00e0d\udb2e\udc79\", \"K\": 9007199254740993}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [-9007199254740993, 9007199254740994, -9007199254740990, true]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [{\"F\": -9007199254740994, \"\": -9007199254740990}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [{\"F\": -9007199254740994, \"\": -9007199254740990}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"\ue18f\": null, \"\": null}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [\"{\", 9007199254740993, -9007199254740990, 9007199254740990]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"\", \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [\"{\", 9007199254740993, -9007199254740990]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"\", \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [\"{\", 9007199254740993, \"{\"]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.meter.usage\", \"body\": {\"\udbbd\udf9f\u009d\uda23\udd0a7\": 12503074, \"\\u0006e\u00e9\udb94\udf32\u00f8\": 1700, \"\u0099\ud9e8\udf70\": null}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.meter.usage\", \"body\": {\"\udbbd\udf9f\u009d\uda23\udd0a7\": 12503074, \"\\u0006e\u00e9\udb94\udf32\u00f8\": 1700, \"\u0099\ud9e8\udf70\": null}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [-9007199254740994, \"\ud9b5\udebe\u00fe^\"]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate\", \"body\": {\"\\n\u00e7a\": {\"\udb01\udcc8\uda64\udfa4\u00c1\": true, \"\ud9c9\udc74\": 230378698}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate\", \"body\": {\"\\n\u00e7a\": {\"\udb01\udcc8\uda64\udfa4\u00c1\": true, \"\ud9c9\udc74\": 230378698}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate\", \"body\": {\"\\n\u00e7a\": {\"\udb01\udcc8\uda64\udfa4\u00c1\": true, \"\ud9c9\udc74\": 230378698}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate\", \"body\": {\"\\n\u00e7a\": {\"\udb01\udcc8\uda64\udfa4\u00c1\": true, \"\ud9c9\udc74\": 230378698}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.gate\", \"body\": {\"\\n\u00e7a\": {\"\udb01\udcc8\uda64\udfa4\u00c1\": true, \"\ud9c9\udc74\": 230378698}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [{\"\ud8f9\ude91\u00fc\ud898\udf75\ud84a\udcce;\": -9007199254740994, \"\\u001b\u00b1\": {\"\udb11\udc66\": null, \"\u00ee;\": 329507818}, \"\": null, \"d\": 9007199254740991}, {\"\ud8f9\ude91\u00fc\ud898\udf75\ud84a\udcce;\": -9007199254740994, \"\\u001b\u00b1\": {\"\udb11\udc66\": null, \"\u00ee;\": 329507818}, \"\": null, \"d\": 9007199254740991}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": [{\"\ud8f9\ude91\u00fc\ud898\udf75\ud84a\udcce;\": -9007199254740994, \"\\u001b\u00b1\": {\"\udb11\udc66\": null, \"\u00ee;\": 329507818}, \"\": null, \"d\": 9007199254740991}, {\"\ud8f9\ude91\u00fc\ud898\udf75\ud84a\udcce;\": -9007199254740994, \"\\u001b\u00b1\": {\"\udb11\udc66\": null, \"\u00ee;\": 329507818}, \"\": null, \"d\": 9007199254740991}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": [23884339731618301509462130688], \"type\": \"ai4.gate\", \"body\": {}, \"body_sha256\": \"44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a\", \"signer_key_id\": \"f2963349a24c693b954d8050fdc9478158f7acf25c456fa383e38524298f8833\", \"signature_b64\": \"h4l2SZBm2JsDLnu6ldNYePzfnY9MCkbB/oYElt2Ku/3Lcnml9yyHIl/gvhuqfAMBTaagMY6iL9RLdmKXv+VRBA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": [23884339731618301509462130688], \"type\": \"ai4.gate\", \"body\": {}, \"body_sha256\": \"44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a\", \"signer_key_id\": \"f2963349a24c693b954d8050fdc9478158f7acf25c456fa383e38524298f8833\", \"signature_b64\": \"h4l2SZBm2JsDLnu6ldNYePzfnY9MCkbB/oYElt2Ku/3Lcnml9yyHIl/gvhuqfAMBTaagMY6iL9RLdmKXv+VRBA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.authority.assessment\", \"body\": {\"\\u001a\": {\"\u00f3g\u00db\ud920\udc5a\udb88\ude65\": true, \"\\\\\\\\\": -9007199254740992, \">\": 9007199254740990, \"u\\u0001\uda80\udc42p\ud8e3\udc7c\": -9007199254740994}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.authority.assessment\", \"body\": {\"\\u001a\": {\"\u00f3g\u00db\ud920\udc5a\udb88\ude65\": true, \"\\\\\\\\\": -9007199254740992, \">\": 9007199254740990, \"u\\u0001\uda80\udc42p\ud8e3\udc7c\": -9007199254740994}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.authority.assessment\", \"body\": {\"\\u001a\": {\"\u00f3g\u00db\ud920\udc5a\udb88\ude65\": true, \"\\\\\\\\\": -9007199254740992, \">\": 9007199254740990, \"u\\u0001\uda80\udc42p\ud8e3\udc7c\": -9007199254740994}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.authority.assessment\", \"body\": {\"\\u001a\": {\"\u00f3g\u00db\ud920\udc5a\udb88\ude65\": true, \"\\\\\\\\\": -9007199254740992, \">\": 9007199254740990, \"u\\u0001\uda80\udc42p\ud8e3\udc7c\": -9007199254740994}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.authority.assessment\", \"body\": {\"\\u001a\": {\"\u00f3g\u00db\ud920\udc5a\udb88\ude65\": true, \"\\\\\\\\\": -9007199254740992, \">\": 9007199254740990, \"u\\u0001\uda80\udc42p\ud8e3\udc7c\": -9007199254740994}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [{\"\u00a8\u00ea\u00c9\ud8d1\udc65\ud923\udd69\": false}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"v\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"v\": -9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"\", \"type\": \"ai4.meter.usage\", \"body\": {\"v\": [[], {\"\u00aa\": null, \"\u0088+\\u0002e\u00d7\": -82479}, 9007199254740990, [{\"J\\u0015\\t\": \"\udbaa\udfe1\"}, 9007199254740992]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": null, \"type\": \"ai4.gate\", \"body\": {\"\\u001d\u00c2\\u000b\u00a6\u0089\": {\"?\\u0016\": null}, \",\\u001b%\u0092r\": {\"\ud900\udef9\": false}, \"\u0096\uf22c\": [true, 9007199254740994, false, -9007199254740994], \"\udba0\udd9e\": {\"\u00c0\u00a4d\u0098.\": -9007199254740991}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.authority.assessment\", \"body\": {\"v\": 9007199254740992}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.test.note\", \"body\": {\"\\f\\u0016\u009b\u00f2^\": {}, \"\udaee\udd600\udbe4\udc58\u008dp\": {\"'\": [-2893531450194, true]}, \"\": [-9007199254740994, 9007199254740994, null, null]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": 1, \"type\": \"ai4.test.note\", \"body\": {\"\\f\\u0016\u009b\u00f2^\": {}, \"\udaee\udd600\udbe4\udc58\u008dp\": {\"'\": [-2893531450194, true]}, \"\": [-9007199254740994, 9007199254740994, null, null]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.test.note\", \"body\": {\"\\f\\u0016\u009b\u00f2^\": {}, \"\udaee\udd600\udbe4\udc58\u008dp\": {\"'\": [-2893531450194, true]}, \"\": [-9007199254740994, 9007199254740994, null, null]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.test.note\", \"body\": {\"\\f\\u0016\u009b\u00f2^\": {}, \"\udaee\udd600\udbe4\udc58\u008dp\": {\"'\": [-2893531450194, true]}, \"\": [-9007199254740994, 9007199254740994, null, null]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.test.note\", \"body\": {\"Uy\\u0001l\": 2665, \"else\": -17466, \"6\\u0017\\u0017z\\u001c[\": 4419886826179886, \"2pQ\\u0007\": 9007199254740993, \"\\u00067\": -9007199254740992}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.test.note\", \"body\": {\"Uy\\u0001l\": 2665, \"else\": -17466, \"6\\u0017\\u0017z\\u001c[\": 4419886826179886, \"2pQ\\u0007\": 9007199254740993, \"\\u00067\": -9007199254740992}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"Uy\\u0001l\": 2665, \"else\": -17466, \"6\\u0017\\u0017z\\u001c[\": 4419886826179886, \"2pQ\\u0007\": 9007199254740993, \"\\u00067\": -9007199254740992}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate\", \"body\": {\"\u00e8\": null, \"\ud9ae\uddef\u00cb~\ud814\uddcb\u00cb\": \"\uda89\ude20\u00ac\u009aA\u00fc>\ud91e\udf78\u00a9\u00dc\ud8c4\udf30\u00dcb$\u00b4\u009c\ud9de\udc99\", \"if\": null, \",\ud8cf\udd52\u0091\ud925\udd34\udb10\udef1\": 145428}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"X\u0099\u0085$\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"v\": [{}, {\"\u0084\u00b4\u0095\": true, \"\": 9007199254740990, \"\\u001f.\\u001f\": -13945}, {\"5\": {}, \"\\u001d0v\": \"\", \"\\u0004Nh\": [[]], \"\": {\"\": {\"\": \"\", \"9\\b3\\n&N\": -9007199254740993, \"1o'U\": 9007199254740992, \"CPeMRO\": null, \"^\": -3275046}}}, [\"\u0092\udb0d\udf1a\ud86e\ude6b\u009f\udaa7\udcc41\\u001d\\u0018\udba9\udf41\", []]]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"\u0082\u00be\u0090\\u0010\u685d\": {}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"PL\": 9007199254740993}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"v\": [-9007199254740994, {}, [], -16627]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.test.note\", \"body\": {\"]\": {}, \"\": 9007199254740990, \"\u00ad\u00f1\u00d3n\u00fc\": []}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": [{\"l<\udaae\udd65\udb89\udf4f\udb0d\udea6\": -9007199254740991}]}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate\", \"body\": {\"\": 9007199254740993, \"RM\": -180398, \"ggY\\u0016\": -9007199254740993, \"\\u001dS;%\": null, \"\\u0005\": null}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1 \", \"type\": \"ai4.gate\", \"body\": {\"v\": 9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.gate\", \"body\": {\"v\": 9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": true, \"type\": \"ai4.meter.usage\", \"body\": {\"v\": 9007199254740994}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.meter.usage",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.authority.assessment\", \"body\": {\"\": {\"3e\\\\YvQ\": [null, 9007199254740992, 9007199254740992, 9007199254740993]}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"2\", \"type\": \"ai4.test.note\", \"body\": {\"L/P7\": {\"p{\": null, \"mw\": -4491800}, \"\": {\"dict\": 9007199254740990, \"\\u0014_\": 9007199254740994, \"\": 9007199254740992, \"^W0\": 9007199254740993, \"J\\r#Np0\": -9007199254740990}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.test.note",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.gate.receipt\", \"body\": {\"rg\": 9007199254740993, \"\\t\": {\"=>nX9\": \"\uda0d\udf98/\", \"\\u00056*\\u0019a_\": null, \"KpRP\\u0000\\u001a\": \"(\u00fc\u0081\u00a7F\u00d0\u0097\u00e0\u009f\ud964\udd70\u00eb9Yt\u00af\u00ae\"}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.authority.assessment",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"\": {\"\u008d\udb7b\udcb7\\u000e\u00a2\u0089\": null, \"\u00cc\": null}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"\": {\"\u008d\udb7b\udcb7\\u000e\u00a2\u0089\": null, \"\u00cc\": null}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"\": {\"\u008d\udb7b\udcb7\\u000e\u00a2\u0089\": null, \"\u00cc\": null}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": \"1\", \"type\": \"ai4.test.note\", \"body\": {\"\": {\"\u008d\udb7b\udcb7\\u000e\u00a2\u0089\": null, \"\u00cc\": null}}, \"body_sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"signer_key_id\": \"1111111111111111111111111111111111111111111111111111111111111111\", \"signature_b64\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==\"}",
+   "expected_type": "ai4.gate",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "TYPE_MISMATCH"
+  },
+  {
+   "text": "{\"ai4_record\": [23910301583749184225280], \"type\": \"ai4.gate.receipt\", \"body\": {\"v\": []}, \"body_sha256\": \"65f607d2e00644fbddb419837979e5c33cf8dc8d7bfa2360df0396a6cc837324\", \"signer_key_id\": \"f86c6aace19c7544e9e6b4401b9eeaf08b371de058d1f5652945b5339fbfa834\", \"signature_b64\": \"4BYo9Wp2swmZMU6x3vvuC0d6U1ikM8BhATjLK9Hh3tchXOUxN8PYUxN0qGT3OpLiVDydoiVoThdJTRbHHzaXAw==\"}",
+   "expected_type": "ai4.gate.receipt",
+   "ai4_receipts": "MALFORMED",
+   "gate_verify": "UNSUPPORTED_VERSION"
+  }
+ ]
+}

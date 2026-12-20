@@ -1,0 +1,9 @@
+malformed_credential: permitted=False external=DELEGATION_REJECTED internal=DLG_CRED_MALFORMED step=A2 execution_authorized=false
+expired_credential: permitted=False external=DELEGATION_REJECTED internal=DLG_CRED_EXPIRED step=A12 execution_authorized=false
+replayed_credential_id: permitted=False external=DELEGATION_REJECTED internal=DLG_CREDENTIAL_ID_CONFLICT step=C4 execution_authorized=false
+replayed_proof: permitted=False external=DELEGATION_REJECTED internal=DLG_REPLAYED step=C5 execution_authorized=false
+revoked_credential: permitted=False external=DELEGATION_REJECTED internal=DLG_REVOKED step=C2 execution_authorized=false
+invalid_signature: permitted=False external=DELEGATION_REJECTED internal=DLG_CRED_BAD_SIGNATURE step=A9 execution_authorized=false
+registry_digest_mismatch: permitted=False external=DELEGATION_UNAVAILABLE internal=DLG_REGISTRY_CHANGED step=S3 execution_authorized=false
+clock_rollback: permitted=False external=DELEGATION_UNAVAILABLE internal=DLG_CLOCK_ROLLBACK step=S4 execution_authorized=false
+equivocation_latched: permitted=False external=DELEGATION_UNAVAILABLE internal=DLG_STATE_LATCHED step=S2 execution_authorized=false

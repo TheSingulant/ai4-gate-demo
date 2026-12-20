@@ -1,0 +1,59 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      AI4_AUTHORITY_REAL_INTEGRATION: "0"
+      SOURCE_COMMIT_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: |
+          python -m pip install -U pip
+          python -m pip install -e ".[dev,mcp]"
+      - name: Private runner script syntax (no private repo access)
+        run: sh -n scripts/check-authority-private.sh
+      - name: Record offline environment and checkout provenance
+        run: python scripts/authority-ci-evidence.py
+      - name: Shared receipt package (ai4-receipts; cross-checks are required, not skipped)
+        env:
+          AI4_RECEIPTS_REQUIRE_CROSSCHECK: "1"
+        run: |
+          python -m pip install "rfc8785==0.1.4"
+          python -m pytest packages/ai4-receipts -q
+      - name: Tests (offline; scripted planner, reference authorizer, no secrets)
+        id: offline_tests
+        run: python -m pytest -v --durations=25 --junitxml=ci-evidence/junit.xml
+      - name: Scripted demo
+        run: python -m gate_demo.demo --out demo-output
+      - name: Finalize offline test evidence (including failures)
+        if: always()
+        env:
+          PYTEST_STEP_OUTCOME: ${{ steps.offline_tests.outcome }}
+        run: python scripts/authority-ci-evidence.py
+      - name: Retain scoped offline evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: authority-offline-${{ matrix.python-version }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ci-evidence/junit.xml
+            ci-evidence/metadata.json
+            ci-evidence/dependencies.txt
+          if-no-files-found: error
+          retention-days: 7

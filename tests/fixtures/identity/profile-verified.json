@@ -1,0 +1,31 @@
+{
+  "_note": "Test file written for this project in the shape of ai4.agent-profile.v0 (ai4-resolver src/schema.json at bd0857e). Only the fields the acceptance rule reads are meaningful. Not resolver output.",
+  "schema_version": "ai4.agent-profile.v0",
+  "name": "architect.ai4",
+  "simulation": null,
+  "resolution": {
+    "provider": "unstoppable",
+    "naming_service": "UNS",
+    "chain": "eip155:137",
+    "chain_name": "Polygon",
+    "namehash": "0x66a538e50d11aeaf95cff1ce057b7aa2255290266f4073576beb08450239249d",
+    "owner": "0xa3ac252805dbc452c232dfb2b5eef7f3f274501d"
+  },
+  "trust": {
+    "proof_manifest": {
+      "status": "verified",
+      "uri": "https://www.thesingulant.ai/proof/manifests/architect-ai4.json",
+      "final_url": "https://www.thesingulant.ai/proof/manifests/architect-ai4.json",
+      "declared_sha256": "0d8e6572588523f262ed45598e72835f791922d9d18df0705702185a616c6fae",
+      "computed_sha256": "0d8e6572588523f262ed45598e72835f791922d9d18df0705702185a616c6fae",
+      "schema_version": "ai4.proof-manifest.v1",
+      "subject_name": "architect.ai4",
+      "notes": []
+    },
+    "notes": []
+  },
+  "status": {
+    "overall": "partial",
+    "notes": []
+  }
+}

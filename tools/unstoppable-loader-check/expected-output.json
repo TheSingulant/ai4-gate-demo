@@ -1,0 +1,54 @@
+{
+ "sourceFiles": 11,
+ "inventory": {
+  "skills": [
+   "ai4-names"
+  ],
+  "mcpServers": [
+   {
+    "name": "ai4-names",
+    "type": "command",
+    "command": "python3",
+    "args": [
+     "-B",
+     "${CLAUDE_PLUGIN_ROOT}/assets/server/ai4_names_server.py"
+    ]
+   }
+  ],
+  "hooks": 0,
+  "commands": 0,
+  "agents": 0
+ },
+ "codex": {
+  "warnings": [],
+  "displayName": "Ai4 Names",
+  "files": [
+   ".codex-plugin/plugin.json",
+   ".mcp.json",
+   "README.md",
+   "SOURCE_README.md",
+   "assets/server/ai4_names_server.py",
+   "assets/server/gate_verify/__init__.py",
+   "assets/server/gate_verify/authority.py",
+   "assets/server/gate_verify/name_control.py",
+   "assets/server/gate_verify/presence.py",
+   "assets/server/gate_verify/signed_record.py",
+   "assets/server/gate_verify/verify.py",
+   "skills/ai4-names/SKILL.md"
+  ],
+  "mcp": {
+   "mcpServers": {
+    "ai4-names": {
+     "command": "python3",
+     "args": [
+      "-B",
+      "./assets/server/ai4_names_server.py"
+     ],
+     "cwd": "."
+    }
+   }
+  },
+  "toolServerCarried": true,
+  "verifierFilesCarried": 6
+ }
+}

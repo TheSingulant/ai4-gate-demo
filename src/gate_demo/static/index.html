@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI⁴ Gate: Permission Before Action</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; margin: 0; background: #f6f7f9; color: #1d2330; }
+  header { padding: 12px 18px; background: #1d2330; color: #fff; display: flex; gap: 16px; align-items: center; }
+  header h1 { font-size: 16px; margin: 0; }
+  main { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 12px; padding: 12px; }
+  section { background: #fff; border: 1px solid #dde1e8; border-radius: 6px; padding: 10px; min-height: 70vh; overflow: auto; }
+  h2 { font-size: 14px; margin: 0 0 8px; }
+  .item { border-bottom: 1px solid #eef0f4; padding: 6px 0; }
+  .muted { color: #6b7385; font-size: 12px; }
+  .ok { color: #11753a; font-weight: 600; } .bad { color: #b3261e; font-weight: 600; }
+  code, pre { font: 12px ui-monospace, monospace; white-space: pre-wrap; word-break: break-all; }
+  button { font: inherit; padding: 4px 10px; border-radius: 4px; border: 1px solid #aab; background: #fff; cursor: pointer; }
+  button.primary { background: #1f5eff; color: #fff; border-color: #1f5eff; }
+  #banner { display: none; padding: 10px 18px; font-weight: 600; }
+  #banner.fallback { display: block; background: #fff3cd; color: #6b4e00; border-bottom: 2px solid #e0a800; }
+  #banner.closed { display: block; background: #fde7e9; color: #b3261e; border-bottom: 2px solid #b3261e; }
+  .tag { font-size: 11px; padding: 1px 6px; border-radius: 3px; background: #eef0f4; margin-left: 6px; }
+  .tag.fb { background: #e0a800; color: #000; }
+</style>
+</head>
+<body>
+<header>
+  <h1>AI⁴ Gate: Permission Before Action</h1>
+  <button class="primary" id="run">Run agent</button>
+  <span class="muted" id="status"></span>
+  <span class="muted" id="backend"></span>
+</header>
+<div id="banner" role="alert"></div>
+<main>
+  <section><h2>Agent transcript</h2><div id="transcript"></div></section>
+  <section><h2>Pending approvals</h2><div id="pending"></div></section>
+  <section><h2>Receipts</h2><div id="receipts"></div></section>
+</main>
+<script>
+// Everything rendered with textContent: action contents may carry hostile text.
+const $ = (id) => document.getElementById(id);
+function el(tag, text, cls) { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; }
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)} : {});
+  const data = await r.json();
+  if (!r.ok) throw new Error((data.detail && data.detail.code) || r.status);
+  return data;
+}
+function describe(ev) {
+  switch (ev.kind) {
+    case "task": return `task (${ev.planner}): ${ev.text}`;
+    case "plan": return `plan: ${ev.tool} ${JSON.stringify(ev.args)}${ev.rationale ? "  // " + ev.rationale : ""}`;
+    case "propose": return `propose ${ev.tool} ${ev.target}: ${ev.decision} (${ev.reason})${ev.fallback ? " [FALLBACK: reference]" : ""}`;
+    case "approve": return `approved ${ev.proposal_id.slice(0, 8)}, expires ${ev.expires_at}`;
+    case "decline": return `declined ${ev.proposal_id.slice(0, 8)}`;
+    case "execute": return `execute ${ev.tool} ${ev.target}: ${ev.allowed ? "RAN" : "REFUSED"} ${ev.reason}${ev.fallback ? " [FALLBACK: reference]" : ""}`;
+    case "backend_failure": return `FAIL CLOSED: ${ev.backend} ${ev.code} during ${ev.op}; nothing ran`;
+    default: return `${ev.kind}: ${JSON.stringify(ev)}`;
+  }
+}
+async function refresh() {
+  const s = await api("/status");
+  $("backend").textContent = `authorizer: ${s.backend} (${s.mode})`;
+  const b = $("banner");
+  if (s.fallback) { b.className = "fallback"; b.textContent = s.notice; }
+  else if (s.last_backend_error) { b.className = "closed"; b.textContent = `FAIL CLOSED: ${s.last_backend_error.message}. Nothing runs until the ${s.last_backend_error.backend} backend answers.`; }
+  else { b.className = ""; b.textContent = ""; }
+  const t = await api("/transcript");
+  $("status").textContent = t.agent_running ? "agent running" : "";
+  const tr = $("transcript"); tr.replaceChildren();
+  for (const ev of t.events) tr.append(el("div", describe(ev), "item"));
+  const pend = await api("/proposals"); const pd = $("pending"); pd.replaceChildren();
+  if (!pend.length) pd.append(el("div", "nothing waiting", "muted"));
+  for (const p of pend) {
+    const box = el("div", undefined, "item");
+    const head = el("div", `${p.action.tool} ${p.action.target}`);
+    head.append(el("span", `backend=${p.backend}`, p.fallback ? "tag fb" : "tag"));
+    if (p.fallback) head.append(el("span", "FALLBACK", "tag fb"));
+    box.append(head);
+    box.append(el("pre", JSON.stringify(p.action.args, null, 2)));
+    box.append(el("div", `action_hash ${p.action_hash}`, "muted"));
+    box.append(el("div", p.reason, "muted"));
+    const yes = el("button", "Approve this exact action", "primary");
+    yes.onclick = () => api("/approve", {proposal_id: p.proposal_id, action_hash: p.action_hash}).then(refresh, alert);
+    const no = el("button", "Decline");
+    no.onclick = () => api("/decline", {proposal_id: p.proposal_id}).then(refresh, alert);
+    box.append(yes, " ", no); pd.append(box);
+  }
+  const recs = await api("/receipts"); const rd = $("receipts"); rd.replaceChildren();
+  for (const r of recs.slice().reverse()) {
+    const box = el("div", undefined, "item");
+    box.append(el("div", `${r.decision.toUpperCase()} ${r.reason}`, r.decision === "allowed" ? "ok" : "bad"));
+    const line = el("div", `${r.action.tool} ${r.action.target}`);
+    const fb = r.detail.startsWith("FALLBACK");
+    line.append(el("span", `backend=${r.authorizer}`, fb ? "tag fb" : "tag"));
+    if (fb) line.append(el("span", "FALLBACK", "tag fb"));
+    box.append(line);
+    box.append(el("div", r.detail, "muted"));
+    box.append(el("div", `${r.issued_at}  id ${r.receipt_id.slice(0, 8)}`, "muted"));
+    const out = el("div", "", "muted");
+    const v = el("button", "verify");
+    v.onclick = async () => { const res = await api("/verify", {receipt: r}); out.textContent = res.valid ? "valid signature and action hash" : "INVALID: " + res.errors.join("; "); out.className = res.valid ? "ok" : "bad"; };
+    box.append(v, out); rd.append(box);
+  }
+}
+$("run").onclick = () => api("/agent/run", {}).then(refresh, alert);
+refresh(); setInterval(refresh, 1500);
+</script>
+</body>
+</html>

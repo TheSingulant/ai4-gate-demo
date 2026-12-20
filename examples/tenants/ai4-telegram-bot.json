@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "tenant": "singulant",
+  "tools": [
+    {
+      "name": "post_reply",
+      "description": "Post one reply in a Telegram chat. Surface is exactly private, group or channel. The bot reports a supergroup as group; a raw supergroup is denied. No message text is sent.",
+      "params": ["surface"],
+      "target": "{surface}"
+    }
+  ],
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "tool": "post_reply",
+        "target": "private",
+        "decision": "allow",
+        "reason": "the bot may answer in a private chat"
+      },
+      {
+        "tool": "post_reply",
+        "target": "group",
+        "decision": "allow",
+        "reason": "the bot may answer in a group"
+      },
+      {
+        "tool": "post_reply",
+        "decision": "deny",
+        "reason": "the bot does not post in channels or anywhere else"
+      }
+    ]
+  }
+}

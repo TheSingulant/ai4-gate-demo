@@ -1,0 +1,721 @@
+{
+  "chains": [
+    {
+      "expect": "ok",
+      "name": "intact",
+      "records": [
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+            "checks_passed": [
+              "authorize",
+              "scope",
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000000,
+            "demonstration_only": true,
+            "dropped": false,
+            "execution_authorized": false,
+            "input_sha256": "3ed58f7579f652e57f81a55308c34260071d48dfdddcd68b240ab64ad0a3148c",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "allow",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "reason": "ALLOWED",
+            "recipient": "ad-network.example",
+            "seq": 0,
+            "simulated": true,
+            "simulated_export_recorded": true,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "allow",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "allow"
+            }
+          },
+          "body_sha256": "4a5d39a0be758641e1a51744d7501f1d8ad96acc89c7eb8517a2108ae09d5d75",
+          "signature_b64": "JDNRb7TJPiLJJQsCtlUWsOxQN99hqgTGlEZJdUJb+P/5l2kjzC0cpvdXUaLrQA9luA59fqnSrv25+Np5hbs4Bw==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        },
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": null,
+            "checks_passed": [
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000001,
+            "demonstration_only": true,
+            "dropped": true,
+            "execution_authorized": false,
+            "input_sha256": "24442c5fb580ad44691b04aabb0618e40953e6c207dcc8de4292a5c439fdd0c0",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "refuse",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "8c966038749ca10c92220d798ec8b71f70740fd5a6b96e5e9aa4eebcf020f454",
+            "reason": "MISSING_AUTHORIZATION",
+            "recipient": "ad-network.example",
+            "seq": 1,
+            "simulated": true,
+            "simulated_export_recorded": false,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "refuse",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "refuse"
+            }
+          },
+          "body_sha256": "174ccb6d25a1fb454a4e49f4088452599a61e1a4ff1e28f6344f46ec75158c90",
+          "signature_b64": "uDsCnPAdf3y3avtWfjBJ7O5dIeXeq94XdccwYKXFawF12tHApArE2UH5t/NoNy0VLSUHCJ0UghZ17tJ/2urlCg==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        },
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+            "checks_passed": [
+              "authorize",
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000002,
+            "demonstration_only": true,
+            "dropped": true,
+            "execution_authorized": false,
+            "input_sha256": "80a8f3d1c1600e6ce8ffcd83483c0f627d0a1b4e1d7eb11b13c84086f3daa038",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "refuse",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "9bd1d516b6021a5a751e06f2551de8cfe587ec07c82fe29a2af1341384316e8f",
+            "reason": "RECIPIENT_OUT_OF_SCOPE",
+            "recipient": "other-network.example",
+            "seq": 2,
+            "simulated": true,
+            "simulated_export_recorded": false,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "allow",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "refuse"
+            }
+          },
+          "body_sha256": "2d17bd54d603cda0b33bf672b8cfef8c117596b06c9266a58c0687283e639f04",
+          "signature_b64": "jOH9vK3wuW4OFbrNOoNt3wzV0TaW6ht7iX2F9/j+gy+UmS2zgpynJPufr9XQQtB9sl7hvyj6WNInPgKmZ4PfAQ==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        }
+      ],
+      "tip": "77396fc777e645cd7e8dbd7c00653255eade86aee97c5d2eb74b3c08c27d5063"
+    },
+    {
+      "expect": "edit",
+      "fault_index": 1,
+      "name": "edited",
+      "records": [
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+            "checks_passed": [
+              "authorize",
+              "scope",
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000000,
+            "demonstration_only": true,
+            "dropped": false,
+            "execution_authorized": false,
+            "input_sha256": "3ed58f7579f652e57f81a55308c34260071d48dfdddcd68b240ab64ad0a3148c",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "allow",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "reason": "ALLOWED",
+            "recipient": "ad-network.example",
+            "seq": 0,
+            "simulated": true,
+            "simulated_export_recorded": true,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "allow",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "allow"
+            }
+          },
+          "body_sha256": "4a5d39a0be758641e1a51744d7501f1d8ad96acc89c7eb8517a2108ae09d5d75",
+          "signature_b64": "JDNRb7TJPiLJJQsCtlUWsOxQN99hqgTGlEZJdUJb+P/5l2kjzC0cpvdXUaLrQA9luA59fqnSrv25+Np5hbs4Bw==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        },
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": null,
+            "checks_passed": [
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000001,
+            "demonstration_only": true,
+            "dropped": true,
+            "execution_authorized": false,
+            "input_sha256": "24442c5fb580ad44691b04aabb0618e40953e6c207dcc8de4292a5c439fdd0c0",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "allow",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "8c966038749ca10c92220d798ec8b71f70740fd5a6b96e5e9aa4eebcf020f454",
+            "reason": "MISSING_AUTHORIZATION",
+            "recipient": "ad-network.example",
+            "seq": 1,
+            "simulated": true,
+            "simulated_export_recorded": false,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "refuse",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "refuse"
+            }
+          },
+          "body_sha256": "174ccb6d25a1fb454a4e49f4088452599a61e1a4ff1e28f6344f46ec75158c90",
+          "signature_b64": "uDsCnPAdf3y3avtWfjBJ7O5dIeXeq94XdccwYKXFawF12tHApArE2UH5t/NoNy0VLSUHCJ0UghZ17tJ/2urlCg==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        },
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+            "checks_passed": [
+              "authorize",
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000002,
+            "demonstration_only": true,
+            "dropped": true,
+            "execution_authorized": false,
+            "input_sha256": "80a8f3d1c1600e6ce8ffcd83483c0f627d0a1b4e1d7eb11b13c84086f3daa038",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "refuse",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "9bd1d516b6021a5a751e06f2551de8cfe587ec07c82fe29a2af1341384316e8f",
+            "reason": "RECIPIENT_OUT_OF_SCOPE",
+            "recipient": "other-network.example",
+            "seq": 2,
+            "simulated": true,
+            "simulated_export_recorded": false,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "allow",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "refuse"
+            }
+          },
+          "body_sha256": "2d17bd54d603cda0b33bf672b8cfef8c117596b06c9266a58c0687283e639f04",
+          "signature_b64": "jOH9vK3wuW4OFbrNOoNt3wzV0TaW6ht7iX2F9/j+gy+UmS2zgpynJPufr9XQQtB9sl7hvyj6WNInPgKmZ4PfAQ==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        }
+      ],
+      "tip": "77396fc777e645cd7e8dbd7c00653255eade86aee97c5d2eb74b3c08c27d5063"
+    },
+    {
+      "expect": "deletion",
+      "name": "deleted_middle",
+      "records": [
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+            "checks_passed": [
+              "authorize",
+              "scope",
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000000,
+            "demonstration_only": true,
+            "dropped": false,
+            "execution_authorized": false,
+            "input_sha256": "3ed58f7579f652e57f81a55308c34260071d48dfdddcd68b240ab64ad0a3148c",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "allow",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "reason": "ALLOWED",
+            "recipient": "ad-network.example",
+            "seq": 0,
+            "simulated": true,
+            "simulated_export_recorded": true,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "allow",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "allow"
+            }
+          },
+          "body_sha256": "4a5d39a0be758641e1a51744d7501f1d8ad96acc89c7eb8517a2108ae09d5d75",
+          "signature_b64": "JDNRb7TJPiLJJQsCtlUWsOxQN99hqgTGlEZJdUJb+P/5l2kjzC0cpvdXUaLrQA9luA59fqnSrv25+Np5hbs4Bw==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        },
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+            "checks_passed": [
+              "authorize",
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000002,
+            "demonstration_only": true,
+            "dropped": true,
+            "execution_authorized": false,
+            "input_sha256": "80a8f3d1c1600e6ce8ffcd83483c0f627d0a1b4e1d7eb11b13c84086f3daa038",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "refuse",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "9bd1d516b6021a5a751e06f2551de8cfe587ec07c82fe29a2af1341384316e8f",
+            "reason": "RECIPIENT_OUT_OF_SCOPE",
+            "recipient": "other-network.example",
+            "seq": 2,
+            "simulated": true,
+            "simulated_export_recorded": false,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "allow",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "refuse"
+            }
+          },
+          "body_sha256": "2d17bd54d603cda0b33bf672b8cfef8c117596b06c9266a58c0687283e639f04",
+          "signature_b64": "jOH9vK3wuW4OFbrNOoNt3wzV0TaW6ht7iX2F9/j+gy+UmS2zgpynJPufr9XQQtB9sl7hvyj6WNInPgKmZ4PfAQ==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        }
+      ],
+      "tip": "77396fc777e645cd7e8dbd7c00653255eade86aee97c5d2eb74b3c08c27d5063"
+    },
+    {
+      "expect": "reorder",
+      "name": "reordered",
+      "records": [
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+            "checks_passed": [
+              "authorize",
+              "scope",
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000000,
+            "demonstration_only": true,
+            "dropped": false,
+            "execution_authorized": false,
+            "input_sha256": "3ed58f7579f652e57f81a55308c34260071d48dfdddcd68b240ab64ad0a3148c",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "allow",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "reason": "ALLOWED",
+            "recipient": "ad-network.example",
+            "seq": 0,
+            "simulated": true,
+            "simulated_export_recorded": true,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "allow",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "allow"
+            }
+          },
+          "body_sha256": "4a5d39a0be758641e1a51744d7501f1d8ad96acc89c7eb8517a2108ae09d5d75",
+          "signature_b64": "JDNRb7TJPiLJJQsCtlUWsOxQN99hqgTGlEZJdUJb+P/5l2kjzC0cpvdXUaLrQA9luA59fqnSrv25+Np5hbs4Bw==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        },
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+            "checks_passed": [
+              "authorize",
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000002,
+            "demonstration_only": true,
+            "dropped": true,
+            "execution_authorized": false,
+            "input_sha256": "80a8f3d1c1600e6ce8ffcd83483c0f627d0a1b4e1d7eb11b13c84086f3daa038",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "refuse",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "9bd1d516b6021a5a751e06f2551de8cfe587ec07c82fe29a2af1341384316e8f",
+            "reason": "RECIPIENT_OUT_OF_SCOPE",
+            "recipient": "other-network.example",
+            "seq": 2,
+            "simulated": true,
+            "simulated_export_recorded": false,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "allow",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "refuse"
+            }
+          },
+          "body_sha256": "2d17bd54d603cda0b33bf672b8cfef8c117596b06c9266a58c0687283e639f04",
+          "signature_b64": "jOH9vK3wuW4OFbrNOoNt3wzV0TaW6ht7iX2F9/j+gy+UmS2zgpynJPufr9XQQtB9sl7hvyj6WNInPgKmZ4PfAQ==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        },
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": null,
+            "checks_passed": [
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000001,
+            "demonstration_only": true,
+            "dropped": true,
+            "execution_authorized": false,
+            "input_sha256": "24442c5fb580ad44691b04aabb0618e40953e6c207dcc8de4292a5c439fdd0c0",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "refuse",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "8c966038749ca10c92220d798ec8b71f70740fd5a6b96e5e9aa4eebcf020f454",
+            "reason": "MISSING_AUTHORIZATION",
+            "recipient": "ad-network.example",
+            "seq": 1,
+            "simulated": true,
+            "simulated_export_recorded": false,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "refuse",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "refuse"
+            }
+          },
+          "body_sha256": "174ccb6d25a1fb454a4e49f4088452599a61e1a4ff1e28f6344f46ec75158c90",
+          "signature_b64": "uDsCnPAdf3y3avtWfjBJ7O5dIeXeq94XdccwYKXFawF12tHApArE2UH5t/NoNy0VLSUHCJ0UghZ17tJ/2urlCg==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        }
+      ],
+      "tip": "77396fc777e645cd7e8dbd7c00653255eade86aee97c5d2eb74b3c08c27d5063"
+    },
+    {
+      "expect": "deletion",
+      "name": "deleted_tail",
+      "records": [
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+            "checks_passed": [
+              "authorize",
+              "scope",
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000000,
+            "demonstration_only": true,
+            "dropped": false,
+            "execution_authorized": false,
+            "input_sha256": "3ed58f7579f652e57f81a55308c34260071d48dfdddcd68b240ab64ad0a3148c",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "allow",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "reason": "ALLOWED",
+            "recipient": "ad-network.example",
+            "seq": 0,
+            "simulated": true,
+            "simulated_export_recorded": true,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "allow",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "allow"
+            }
+          },
+          "body_sha256": "4a5d39a0be758641e1a51744d7501f1d8ad96acc89c7eb8517a2108ae09d5d75",
+          "signature_b64": "JDNRb7TJPiLJJQsCtlUWsOxQN99hqgTGlEZJdUJb+P/5l2kjzC0cpvdXUaLrQA9luA59fqnSrv25+Np5hbs4Bw==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        },
+        {
+          "ai4_record": "1",
+          "body": {
+            "authorization_sha256": null,
+            "checks_passed": [
+              "gate",
+              "prove"
+            ],
+            "decided_at": 1790000001,
+            "demonstration_only": true,
+            "dropped": true,
+            "execution_authorized": false,
+            "input_sha256": "24442c5fb580ad44691b04aabb0618e40953e6c207dcc8de4292a5c439fdd0c0",
+            "label": "simulated beacon, demonstration only",
+            "outcome": "refuse",
+            "policy_id": "signal-demo",
+            "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+            "prev_sha256": "8c966038749ca10c92220d798ec8b71f70740fd5a6b96e5e9aa4eebcf020f454",
+            "reason": "MISSING_AUTHORIZATION",
+            "recipient": "ad-network.example",
+            "seq": 1,
+            "simulated": true,
+            "simulated_export_recorded": false,
+            "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+            "version": 1,
+            "walls": {
+              "authorize": "refuse",
+              "gate": "allow",
+              "prove": "allow",
+              "scope": "refuse"
+            }
+          },
+          "body_sha256": "174ccb6d25a1fb454a4e49f4088452599a61e1a4ff1e28f6344f46ec75158c90",
+          "signature_b64": "uDsCnPAdf3y3avtWfjBJ7O5dIeXeq94XdccwYKXFawF12tHApArE2UH5t/NoNy0VLSUHCJ0UghZ17tJ/2urlCg==",
+          "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+          "type": "ai4.signal.decision"
+        }
+      ],
+      "tip": "77396fc777e645cd7e8dbd7c00653255eade86aee97c5d2eb74b3c08c27d5063"
+    }
+  ],
+  "domain_label": "AI4-SIGNED-RECORD-v1",
+  "format": "AI4 Signed Record v1 signal-gate vectors",
+  "keys": {
+    "consent": {
+      "derivation": "ai4-receipts TEST-ONLY vector key: signal-consent",
+      "key_id": "f939ca90f3421342f34e63026d6619feeb7dd74df94ea7a7c71557cf6a7eef48",
+      "public_key_hex": "588220ceca17bdc8799a037f7ea82c7fc0beb9131de3c4e1e6c4a5d0e60e4e0e"
+    },
+    "report": {
+      "derivation": "ai4-receipts TEST-ONLY vector key: signal-report",
+      "key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+      "public_key_hex": "c1cbf710d357d662923792bd57285dcf437bd256d095bac9492a09afd770d361"
+    }
+  },
+  "label": "simulated beacon, demonstration only",
+  "records": [
+    {
+      "canonical_body_utf8": "{\"app_id\":\"phone-listener\",\"demonstration_only\":true,\"execution_authorized\":false,\"expires_at\":1790003600,\"exports\":[{\"identifier_type\":\"beacon_id\",\"recipient\":\"ad-network.example\"}],\"label\":\"simulated beacon, demonstration only\",\"not_before\":1790000000,\"purpose\":\"ad_matching\",\"simulated\":true,\"user_id_hash\":\"6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544\",\"version\":1}",
+      "expect_signature": "OK",
+      "name": "authorization",
+      "record": {
+        "ai4_record": "1",
+        "body": {
+          "app_id": "phone-listener",
+          "demonstration_only": true,
+          "execution_authorized": false,
+          "expires_at": 1790003600,
+          "exports": [
+            {
+              "identifier_type": "beacon_id",
+              "recipient": "ad-network.example"
+            }
+          ],
+          "label": "simulated beacon, demonstration only",
+          "not_before": 1790000000,
+          "purpose": "ad_matching",
+          "simulated": true,
+          "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+          "version": 1
+        },
+        "body_sha256": "b3b0b9863d8215c8d8a8fc39d879cce114acc884ed5c3cff96a7b3a4cf1ce96b",
+        "signature_b64": "fafSDG67KUf28IdqjwfISCfzOEt3muZeqY9eKwtvdkmiFXbam6y/8YaFqaLgfYMDMQ+2qhDNpwhIJufc4sASAw==",
+        "signer_key_id": "f939ca90f3421342f34e63026d6619feeb7dd74df94ea7a7c71557cf6a7eef48",
+        "type": "ai4.signal.authorization"
+      },
+      "signing_input_b64": "QUk0LVNJR05FRC1SRUNPUkQtdjEKYWk0LnNpZ25hbC5hdXRob3JpemF0aW9uCnsiYXBwX2lkIjoicGhvbmUtbGlzdGVuZXIiLCJkZW1vbnN0cmF0aW9uX29ubHkiOnRydWUsImV4ZWN1dGlvbl9hdXRob3JpemVkIjpmYWxzZSwiZXhwaXJlc19hdCI6MTc5MDAwMzYwMCwiZXhwb3J0cyI6W3siaWRlbnRpZmllcl90eXBlIjoiYmVhY29uX2lkIiwicmVjaXBpZW50IjoiYWQtbmV0d29yay5leGFtcGxlIn1dLCJsYWJlbCI6InNpbXVsYXRlZCBiZWFjb24sIGRlbW9uc3RyYXRpb24gb25seSIsIm5vdF9iZWZvcmUiOjE3OTAwMDAwMDAsInB1cnBvc2UiOiJhZF9tYXRjaGluZyIsInNpbXVsYXRlZCI6dHJ1ZSwidXNlcl9pZF9oYXNoIjoiNmM5MDI0NGJlYjYyNWFmNWQ1Yjg1ZmU3NGFlZmIwOWY3YjViZDc4YTgzYTM4MzNiMTI1MWUxZTI5NTM5MDU0NCIsInZlcnNpb24iOjF9",
+      "type": "ai4.signal.authorization"
+    },
+    {
+      "canonical_body_utf8": "{\"authorization_sha256\":\"abababababababababababababababababababababababababababababababab\",\"checks_passed\":[\"authorize\",\"scope\",\"gate\",\"prove\"],\"decided_at\":1790000000,\"demonstration_only\":true,\"dropped\":false,\"execution_authorized\":false,\"input_sha256\":\"3ed58f7579f652e57f81a55308c34260071d48dfdddcd68b240ab64ad0a3148c\",\"label\":\"simulated beacon, demonstration only\",\"outcome\":\"allow\",\"policy_id\":\"signal-demo\",\"policy_sha256\":\"e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2\",\"prev_sha256\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"reason\":\"ALLOWED\",\"recipient\":\"ad-network.example\",\"seq\":0,\"simulated\":true,\"simulated_export_recorded\":true,\"user_id_hash\":\"6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544\",\"version\":1,\"walls\":{\"authorize\":\"allow\",\"gate\":\"allow\",\"prove\":\"allow\",\"scope\":\"allow\"}}",
+      "expect_signature": "OK",
+      "name": "decision_allow",
+      "record": {
+        "ai4_record": "1",
+        "body": {
+          "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+          "checks_passed": [
+            "authorize",
+            "scope",
+            "gate",
+            "prove"
+          ],
+          "decided_at": 1790000000,
+          "demonstration_only": true,
+          "dropped": false,
+          "execution_authorized": false,
+          "input_sha256": "3ed58f7579f652e57f81a55308c34260071d48dfdddcd68b240ab64ad0a3148c",
+          "label": "simulated beacon, demonstration only",
+          "outcome": "allow",
+          "policy_id": "signal-demo",
+          "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+          "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "reason": "ALLOWED",
+          "recipient": "ad-network.example",
+          "seq": 0,
+          "simulated": true,
+          "simulated_export_recorded": true,
+          "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+          "version": 1,
+          "walls": {
+            "authorize": "allow",
+            "gate": "allow",
+            "prove": "allow",
+            "scope": "allow"
+          }
+        },
+        "body_sha256": "4a5d39a0be758641e1a51744d7501f1d8ad96acc89c7eb8517a2108ae09d5d75",
+        "signature_b64": "JDNRb7TJPiLJJQsCtlUWsOxQN99hqgTGlEZJdUJb+P/5l2kjzC0cpvdXUaLrQA9luA59fqnSrv25+Np5hbs4Bw==",
+        "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+        "type": "ai4.signal.decision"
+      },
+      "signing_input_b64": "QUk0LVNJR05FRC1SRUNPUkQtdjEKYWk0LnNpZ25hbC5kZWNpc2lvbgp7ImF1dGhvcml6YXRpb25fc2hhMjU2IjoiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYiIsImNoZWNrc19wYXNzZWQiOlsiYXV0aG9yaXplIiwic2NvcGUiLCJnYXRlIiwicHJvdmUiXSwiZGVjaWRlZF9hdCI6MTc5MDAwMDAwMCwiZGVtb25zdHJhdGlvbl9vbmx5Ijp0cnVlLCJkcm9wcGVkIjpmYWxzZSwiZXhlY3V0aW9uX2F1dGhvcml6ZWQiOmZhbHNlLCJpbnB1dF9zaGEyNTYiOiIzZWQ1OGY3NTc5ZjY1MmU1N2Y4MWE1NTMwOGMzNDI2MDA3MWQ0OGRmZGRkY2Q2OGIyNDBhYjY0YWQwYTMxNDhjIiwibGFiZWwiOiJzaW11bGF0ZWQgYmVhY29uLCBkZW1vbnN0cmF0aW9uIG9ubHkiLCJvdXRjb21lIjoiYWxsb3ciLCJwb2xpY3lfaWQiOiJzaWduYWwtZGVtbyIsInBvbGljeV9zaGEyNTYiOiJlMTc2ZDMyNTlhYTVjMGFjY2M3OThhZWVlMTNkNWZhMzk3YjAwNDU1YWE2Zjk5Y2NjYWYyNTNmYWQ1MDgzNWYyIiwicHJldl9zaGEyNTYiOiIwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwIiwicmVhc29uIjoiQUxMT1dFRCIsInJlY2lwaWVudCI6ImFkLW5ldHdvcmsuZXhhbXBsZSIsInNlcSI6MCwic2ltdWxhdGVkIjp0cnVlLCJzaW11bGF0ZWRfZXhwb3J0X3JlY29yZGVkIjp0cnVlLCJ1c2VyX2lkX2hhc2giOiI2YzkwMjQ0YmViNjI1YWY1ZDViODVmZTc0YWVmYjA5ZjdiNWJkNzhhODNhMzgzM2IxMjUxZTFlMjk1MzkwNTQ0IiwidmVyc2lvbiI6MSwid2FsbHMiOnsiYXV0aG9yaXplIjoiYWxsb3ciLCJnYXRlIjoiYWxsb3ciLCJwcm92ZSI6ImFsbG93Iiwic2NvcGUiOiJhbGxvdyJ9fQ==",
+      "type": "ai4.signal.decision"
+    },
+    {
+      "expect_signature": "BODY_DIGEST_MISMATCH",
+      "name": "decision_edited",
+      "record": {
+        "ai4_record": "1",
+        "body": {
+          "authorization_sha256": null,
+          "checks_passed": [
+            "gate",
+            "prove"
+          ],
+          "decided_at": 1790000001,
+          "demonstration_only": true,
+          "dropped": true,
+          "execution_authorized": false,
+          "input_sha256": "24442c5fb580ad44691b04aabb0618e40953e6c207dcc8de4292a5c439fdd0c0",
+          "label": "simulated beacon, demonstration only",
+          "outcome": "allow",
+          "policy_id": "signal-demo",
+          "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+          "prev_sha256": "8c966038749ca10c92220d798ec8b71f70740fd5a6b96e5e9aa4eebcf020f454",
+          "reason": "MISSING_AUTHORIZATION",
+          "recipient": "ad-network.example",
+          "seq": 1,
+          "simulated": true,
+          "simulated_export_recorded": false,
+          "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+          "version": 1,
+          "walls": {
+            "authorize": "refuse",
+            "gate": "allow",
+            "prove": "allow",
+            "scope": "refuse"
+          }
+        },
+        "body_sha256": "174ccb6d25a1fb454a4e49f4088452599a61e1a4ff1e28f6344f46ec75158c90",
+        "signature_b64": "uDsCnPAdf3y3avtWfjBJ7O5dIeXeq94XdccwYKXFawF12tHApArE2UH5t/NoNy0VLSUHCJ0UghZ17tJ/2urlCg==",
+        "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+        "type": "ai4.signal.decision"
+      }
+    },
+    {
+      "canonical_body_utf8": "{\"authorization_sha256\":\"abababababababababababababababababababababababababababababababab\",\"checks_passed\":[\"authorize\",\"scope\",\"gate\",\"prove\"],\"decided_at\":1790000000,\"demonstration_only\":true,\"dropped\":false,\"execution_authorized\":true,\"input_sha256\":\"3ed58f7579f652e57f81a55308c34260071d48dfdddcd68b240ab64ad0a3148c\",\"label\":\"simulated beacon, demonstration only\",\"outcome\":\"allow\",\"policy_id\":\"signal-demo\",\"policy_sha256\":\"e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2\",\"prev_sha256\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"reason\":\"ALLOWED\",\"recipient\":\"ad-network.example\",\"seq\":0,\"simulated\":true,\"simulated_export_recorded\":true,\"user_id_hash\":\"6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544\",\"version\":1,\"walls\":{\"authorize\":\"allow\",\"gate\":\"allow\",\"prove\":\"allow\",\"scope\":\"allow\"}}",
+      "expect_chain": "malformed",
+      "expect_signature": "OK",
+      "name": "decision_execution_authorized",
+      "record": {
+        "ai4_record": "1",
+        "body": {
+          "authorization_sha256": "abababababababababababababababababababababababababababababababab",
+          "checks_passed": [
+            "authorize",
+            "scope",
+            "gate",
+            "prove"
+          ],
+          "decided_at": 1790000000,
+          "demonstration_only": true,
+          "dropped": false,
+          "execution_authorized": true,
+          "input_sha256": "3ed58f7579f652e57f81a55308c34260071d48dfdddcd68b240ab64ad0a3148c",
+          "label": "simulated beacon, demonstration only",
+          "outcome": "allow",
+          "policy_id": "signal-demo",
+          "policy_sha256": "e176d3259aa5c0accc798aeee13d5fa397b00455aa6f99cccaf253fad50835f2",
+          "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "reason": "ALLOWED",
+          "recipient": "ad-network.example",
+          "seq": 0,
+          "simulated": true,
+          "simulated_export_recorded": true,
+          "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+          "version": 1,
+          "walls": {
+            "authorize": "allow",
+            "gate": "allow",
+            "prove": "allow",
+            "scope": "allow"
+          }
+        },
+        "body_sha256": "041f43464e6c2d5d727661b72ad64e5f3ae27837125143b36f71e23669d34ed0",
+        "signature_b64": "KA+4kzalJGRhzxWtjpJtVYrlq6REFF+5+TJ2LgqzWhIARsIcEDNBecglqF5Lzrd+PDT2KVKLl37Ew5vNw5YKDw==",
+        "signer_key_id": "ca2567c264428d4368bf2ea3d14e67d73e12ffb9327e61dd1be333fadb19ff94",
+        "type": "ai4.signal.decision"
+      },
+      "signing_input_b64": "QUk0LVNJR05FRC1SRUNPUkQtdjEKYWk0LnNpZ25hbC5kZWNpc2lvbgp7ImF1dGhvcml6YXRpb25fc2hhMjU2IjoiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYiIsImNoZWNrc19wYXNzZWQiOlsiYXV0aG9yaXplIiwic2NvcGUiLCJnYXRlIiwicHJvdmUiXSwiZGVjaWRlZF9hdCI6MTc5MDAwMDAwMCwiZGVtb25zdHJhdGlvbl9vbmx5Ijp0cnVlLCJkcm9wcGVkIjpmYWxzZSwiZXhlY3V0aW9uX2F1dGhvcml6ZWQiOnRydWUsImlucHV0X3NoYTI1NiI6IjNlZDU4Zjc1NzlmNjUyZTU3ZjgxYTU1MzA4YzM0MjYwMDcxZDQ4ZGZkZGRjZDY4YjI0MGFiNjRhZDBhMzE0OGMiLCJsYWJlbCI6InNpbXVsYXRlZCBiZWFjb24sIGRlbW9uc3RyYXRpb24gb25seSIsIm91dGNvbWUiOiJhbGxvdyIsInBvbGljeV9pZCI6InNpZ25hbC1kZW1vIiwicG9saWN5X3NoYTI1NiI6ImUxNzZkMzI1OWFhNWMwYWNjYzc5OGFlZWUxM2Q1ZmEzOTdiMDA0NTVhYTZmOTljY2NhZjI1M2ZhZDUwODM1ZjIiLCJwcmV2X3NoYTI1NiI6IjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAiLCJyZWFzb24iOiJBTExPV0VEIiwicmVjaXBpZW50IjoiYWQtbmV0d29yay5leGFtcGxlIiwic2VxIjowLCJzaW11bGF0ZWQiOnRydWUsInNpbXVsYXRlZF9leHBvcnRfcmVjb3JkZWQiOnRydWUsInVzZXJfaWRfaGFzaCI6IjZjOTAyNDRiZWI2MjVhZjVkNWI4NWZlNzRhZWZiMDlmN2I1YmQ3OGE4M2EzODMzYjEyNTFlMWUyOTUzOTA1NDQiLCJ2ZXJzaW9uIjoxLCJ3YWxscyI6eyJhdXRob3JpemUiOiJhbGxvdyIsImdhdGUiOiJhbGxvdyIsInByb3ZlIjoiYWxsb3ciLCJzY29wZSI6ImFsbG93In19",
+      "type": "ai4.signal.decision"
+    }
+  ],
+  "test_salt_hex": "7656603705b65a012dd392867bcd54d57f5af4a8a0b747da3ca6b572e016cbe0",
+  "user_id_hash": "6c90244beb625af5d5b85fe74aefb09f7b5bd78a83a3833b1251e1e295390544",
+  "warning": "TEST-ONLY keys and salt. They protect nothing. Never use them outside these vectors."
+}

@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "tenant": "acme-example",
+  "tools": [
+    {
+      "name": "lookup_order",
+      "description": "Read one order.",
+      "params": [
+        "order_id"
+      ],
+      "target": "orders/{order_id}"
+    },
+    {
+      "name": "refund_payment",
+      "description": "Refund an order in a currency.",
+      "params": [
+        "order_id",
+        "amount_minor",
+        "currency"
+      ],
+      "target": "{currency}"
+    },
+    {
+      "name": "email_customer",
+      "description": "Email a customer from a template.",
+      "params": [
+        "template",
+        "order_id"
+      ],
+      "target": "{template}"
+    },
+    {
+      "name": "delete_account",
+      "description": "Delete a customer account.",
+      "params": [
+        "customer_id"
+      ],
+      "target": "customers/{customer_id}"
+    }
+  ],
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "tool": "lookup_order",
+        "decision": "allow"
+      },
+      {
+        "tool": "refund_payment",
+        "target": "USD",
+        "decision": "needs_approval",
+        "reason": "refunds need a person"
+      },
+      {
+        "tool": "refund_payment",
+        "decision": "deny",
+        "reason": "refunds are in USD only"
+      },
+      {
+        "tool": "email_customer",
+        "target": "order_*",
+        "decision": "allow"
+      },
+      {
+        "tool": "email_customer",
+        "decision": "needs_approval",
+        "reason": "other templates need a person"
+      },
+      {
+        "tool": "delete_account",
+        "decision": "deny",
+        "reason": "agents may not delete accounts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "generated_by": "gate_demo.authority_pilot at 561a21ddd6b8583eede893c823b15c68b0eaf951 (main before #19)",
+  "public_key_hex": "63fa304ca07178e83dcddfa3a1dfad804d01135201b9ee81a0f00d9f7681c845",
+  "rows": [
+    {
+      "metering_receipt_id": "legacy-receipt-7d24a120e7b7553b",
+      "principal": "agent-1",
+      "request_id": "legacy-req-0000",
+      "request_sha256": "4e206cf44bb8b851c80cc9cea3ec6a579ff510da123294b9a081ce16ddaa87d8",
+      "response_json": "{\"action\":{\"args\":{},\"target\":\"tests\",\"tool\":\"run_tests\"},\"action_hash\":\"4e206cf44bb8b851c80cc9cea3ec6a579ff510da123294b9a081ce16ddaa87d8\",\"assessment_id\":\"03e23db1632f497c85aa008d7bd7a2a6\",\"constrain_decision\":\"accept\",\"constrain_schema\":\"0.1.0\",\"decision\":\"ALLOW\",\"environment\":\"pilot\",\"evaluator_id\":\"legacy-engine\",\"execution_authorized\":false,\"expires_at\":\"2026-11-10T15:06:47Z\",\"issued_at\":\"2026-11-10T15:01:47Z\",\"policy_sha256\":\"86e3d227b126be92eafdf1ecddc51060c8332aa12bb9720d5fb443c9dbb9950e\",\"principal\":\"agent-1\",\"reason_code\":\"POLICY_AND_CONSTRAIN_ACCEPT\",\"request_id\":\"legacy-req-0000\",\"runtime_version\":\"t\",\"schema\":\"ai4.authority.assessment.v0.1\",\"signature\":\"GDDo46mpR7iJuEQG7pG53SnP4+gdtjTTOd7eohNidcJk+s9SY5VDobCXfxPIQ4E72zGgm5Ga8dmNBWdWb2/0Bw==\",\"signer_key_id\":\"51b425c056a3fdef36124697e7ac51de184c71230ac09cab156cbad3ed215888\",\"tenant\":\"pilot\"}",
+      "tenant": "pilot"
+    },
+    {
+      "metering_receipt_id": "legacy-receipt-72f082a758addbea",
+      "principal": "agent-1",
+      "request_id": "legacy-req-0001",
+      "request_sha256": "4e206cf44bb8b851c80cc9cea3ec6a579ff510da123294b9a081ce16ddaa87d8",
+      "response_json": "{\"action\":{\"args\":{},\"target\":\"tests\",\"tool\":\"run_tests\"},\"action_hash\":\"4e206cf44bb8b851c80cc9cea3ec6a579ff510da123294b9a081ce16ddaa87d8\",\"assessment_id\":\"e5d03c6b04784f9b846491fa5486b26b\",\"constrain_decision\":\"refuse\",\"constrain_schema\":\"0.1.0\",\"decision\":\"DENY\",\"environment\":\"pilot\",\"evaluator_id\":\"legacy-engine\",\"execution_authorized\":false,\"expires_at\":\"2026-11-10T15:06:47Z\",\"issued_at\":\"2026-11-10T15:01:47Z\",\"policy_sha256\":\"86e3d227b126be92eafdf1ecddc51060c8332aa12bb9720d5fb443c9dbb9950e\",\"principal\":\"agent-1\",\"reason_code\":\"CONSTRAIN_REFUSE\",\"request_id\":\"legacy-req-0001\",\"runtime_version\":\"t\",\"schema\":\"ai4.authority.assessment.v0.1\",\"signature\":\"OJLoT4hKK7kCFFuz0nr7JrH6DLGHUQOk2if1bgQJS9WEZ/0jKDnw5PEShKwv6RfZbWGrS3IwnW85Be+O2fvTAQ==\",\"signer_key_id\":\"51b425c056a3fdef36124697e7ac51de184c71230ac09cab156cbad3ed215888\",\"tenant\":\"pilot\"}",
+      "tenant": "pilot"
+    },
+    {
+      "metering_receipt_id": "legacy-receipt-af0ba11611692c13",
+      "principal": "agent-1",
+      "request_id": "legacy-req-0002",
+      "request_sha256": "4e206cf44bb8b851c80cc9cea3ec6a579ff510da123294b9a081ce16ddaa87d8",
+      "response_json": "{\"action\":{\"args\":{},\"target\":\"tests\",\"tool\":\"run_tests\"},\"action_hash\":\"4e206cf44bb8b851c80cc9cea3ec6a579ff510da123294b9a081ce16ddaa87d8\",\"assessment_id\":\"95f8c5c3c0f14140a5157ab99d819ec9\",\"constrain_decision\":\"revise\",\"constrain_schema\":\"0.1.0\",\"decision\":\"REVISE\",\"environment\":\"pilot\",\"evaluator_id\":\"legacy-engine\",\"execution_authorized\":false,\"expires_at\":\"2026-11-10T15:06:47Z\",\"issued_at\":\"2026-11-10T15:01:47Z\",\"policy_sha256\":\"86e3d227b126be92eafdf1ecddc51060c8332aa12bb9720d5fb443c9dbb9950e\",\"principal\":\"agent-1\",\"reason_code\":\"CONSTRAIN_REVISE\",\"request_id\":\"legacy-req-0002\",\"runtime_version\":\"t\",\"schema\":\"ai4.authority.assessment.v0.1\",\"signature\":\"Dc7xe0jXNDmeHrMx0OFJyHAWxQYiIHv/gtQLUgnaW6r7tt1NfHnhjdunlrX9f0lX/3n3WAy2ISic+9wBC2wnDA==\",\"signer_key_id\":\"51b425c056a3fdef36124697e7ac51de184c71230ac09cab156cbad3ed215888\",\"tenant\":\"pilot\"}",
+      "tenant": "pilot"
+    },
+    {
+      "metering_receipt_id": "legacy-receipt-0eb0de7d2b9ae6fd",
+      "principal": "agent-1",
+      "request_id": "legacy-req-0003",
+      "request_sha256": "c10b6a149a0ed6b7879b28fe16eddd03742f6280a8f3f300d1baf67f2aa4f02c",
+      "response_json": "{\"action\":{\"args\":{\"content\":\"x\",\"path\":\"notes.txt\"},\"target\":\"notes.txt\",\"tool\":\"write_file\"},\"action_hash\":\"c10b6a149a0ed6b7879b28fe16eddd03742f6280a8f3f300d1baf67f2aa4f02c\",\"assessment_id\":\"8718d78584114a34a06dcf56e7b5fcc3\",\"constrain_decision\":\"accept\",\"constrain_schema\":\"0.1.0\",\"decision\":\"REQUIRE_APPROVAL\",\"environment\":\"pilot\",\"evaluator_id\":\"legacy-engine\",\"execution_authorized\":false,\"expires_at\":\"2026-11-10T15:06:47Z\",\"issued_at\":\"2026-11-10T15:01:47Z\",\"policy_sha256\":\"86e3d227b126be92eafdf1ecddc51060c8332aa12bb9720d5fb443c9dbb9950e\",\"principal\":\"agent-1\",\"reason_code\":\"HUMAN_APPROVAL_REQUIRED\",\"request_id\":\"legacy-req-0003\",\"runtime_version\":\"t\",\"schema\":\"ai4.authority.assessment.v0.1\",\"signature\":\"wWV+yUiFl8jo65NP9kvV9QmSxkZX59HFq83YIYC3qs+9uAELV7R//VofRoFwf6pxEV1T3ngHINjy/1wuuc8LBg==\",\"signer_key_id\":\"51b425c056a3fdef36124697e7ac51de184c71230ac09cab156cbad3ed215888\",\"tenant\":\"pilot\"}",
+      "tenant": "pilot"
+    }
+  ],
+  "warning": "TEST-ONLY signing key derived from a public seed. Never trust it."
+}
